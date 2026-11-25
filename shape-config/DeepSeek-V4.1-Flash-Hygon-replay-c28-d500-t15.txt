@@ -1,0 +1,774 @@
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 8319, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 4400
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 85878, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3888
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 126430, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3888
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 180414, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3888
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 31894, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3888
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 72446, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3888
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 112742, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 166726, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 153294, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 207262, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 58758, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 99310, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 139862, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 193846, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 45326, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3744
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 18079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 3080
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 13079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 1008
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 12288, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 1008
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 8079, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 448
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8378, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 432
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 8394, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 432
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 8414, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 432
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 8430, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 432
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 8446, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 432
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 8226, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 8242, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8258, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8270, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8294, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8310, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8326, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8346, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8362, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 416
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 107391, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 304
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 53375, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 304
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 30847, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 296
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 31359, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 296
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 71295, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 296
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 71807, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 296
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 84863, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 296
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 85375, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 296
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 100095, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 100351, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 100607, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 100863, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 105087, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 105599, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 105855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 106111, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 106367, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 106879, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 107135, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 107647, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 24063, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 24575, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 24831, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 25087, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 25343, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 25855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 26111, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 26367, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 26623, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 31615, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 31871, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 32127, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 32639, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 32895, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 33151, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 33407, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 51071, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 51583, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 51839, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 52095, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 52351, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 52863, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 53119, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 53631, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 57855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 58367, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 58623, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 58879, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 59135, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 59647, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 59903, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 60159, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 60415, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 72063, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 72319, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 72575, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 73087, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 73343, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 73599, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 73855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 78079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 78591, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 78847, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 79103, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 79359, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 79871, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 80127, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 80383, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 80639, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 85631, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 85887, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 86143, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 86655, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 86911, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 87167, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 87423, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 98303, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 98815, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 99071, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 99327, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 99583, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 288
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 163378, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 216
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 136446, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 216
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 244430, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 216
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 352414, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 216
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 55394, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 216
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 217242, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 325226, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 109258, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 190310, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 298294, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 406254, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 271362, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 379346, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 82326, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 208
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 28079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 168
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39807, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 160
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 44415, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 160
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 44927, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 160
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93823, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 160
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 31103, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 152
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66943, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 152
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 71551, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 152
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 85119, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 152
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 60365, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 87349, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 107639, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 33381, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 53683, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 80667, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 100969, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 26699, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 73985, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 105343, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 106623, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 17407, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 17535, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 17663, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 17791, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 17919, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18047, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18175, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18303, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18431, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18559, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18815, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 18943, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19071, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19199, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19327, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19455, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19583, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19711, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 19839, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 24319, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 25599, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 32383, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 37631, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 37759, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 37887, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38015, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38143, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38271, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38399, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38527, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38655, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 38783, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39039, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39167, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39295, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39423, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39551, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39679, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 39935, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 40063, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 44543, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 44671, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 44799, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45055, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45183, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45311, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45439, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45567, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45823, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 45951, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46207, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46335, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46463, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46591, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46719, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 46847, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 51327, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 52607, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 58111, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 59391, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 64639, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 64767, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 64895, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65023, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65151, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65279, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65407, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65535, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65663, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 65791, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66047, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66175, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66303, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66431, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66559, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66687, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 66815, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 67071, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 72831, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 78335, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 79615, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 86399, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 91647, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 91775, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 91903, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92031, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92159, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92287, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92415, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92543, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92671, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 92799, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93055, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93183, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93311, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93439, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93567, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93695, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 93951, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 94079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 98559, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 99839, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [232, 64, 512, 54221, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [232, 64, 512, 81205, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 101495, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 27237, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 47539, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 74523, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 20555, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 67841, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 94825, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [376, 64, 512, 41881, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 14897, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 35199, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 62183, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 89167, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 144
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 8192, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 112
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 16384, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 56
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 8099, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 8115, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8131, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8143, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8167, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 8183, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8199, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8219, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 8235, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 108415, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 108927, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 109439, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 109951, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 110975, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 111487, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 111999, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 112511, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 134271, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 135295, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 135807, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 136319, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 136831, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 137855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 138367, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 138879, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 139391, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 147839, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 148863, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 149375, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 149887, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 150399, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 151423, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 151935, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 152447, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 152959, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 161407, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 162431, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 162943, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 163455, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 163967, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 164991, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 165503, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 166015, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 166527, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 188287, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 189311, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 189823, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 190335, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 190847, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 191871, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 192383, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 192895, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 193407, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 201855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 202879, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 203391, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 203903, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 204415, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 205439, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 205951, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 206463, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 206975, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 40831, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 41343, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 41855, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 42367, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 43391, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 43903, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 54399, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 54911, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 55423, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 55935, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 56959, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 57471, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 57983, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 58495, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 94847, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 95359, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 95871, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 96383, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 97407, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 97919, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 98431, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 98943, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [232, 64, 512, 1955, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [232, 64, 512, 1971, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 1987, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 1999, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 2023, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 2039, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 2055, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 2075, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 2091, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [376, 64, 512, 3131, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 3147, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 3167, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 3183, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 3199, 1, 128, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 16
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 112615, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1000, 64, 512, 166599, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 153167, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 207135, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 58631, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1008, 64, 512, 99183, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 139735, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 193719, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1016, 64, 512, 45199, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 107903, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 110463, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 120959, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 121215, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 121471, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 121727, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 121983, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 122239, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 122495, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 122751, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 123007, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 123263, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 123775, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 124031, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 124287, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 124543, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 124799, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 125055, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 125311, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 125567, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 125823, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 134783, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 137343, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 148351, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 150911, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 161919, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 164479, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 174975, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 175231, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 175487, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 175743, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 175999, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 176255, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 176511, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 176767, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 177023, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 177279, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 177791, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 178047, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 178303, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 178559, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 178815, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 179071, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 179327, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 179583, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 179839, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 188799, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 191359, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 202367, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 204927, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 26495, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 26751, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 27007, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 27263, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 27519, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 27775, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 28031, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 28287, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 28543, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 28799, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 29311, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 29567, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 29823, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 30079, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 30335, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 30591, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 40319, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 42879, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 53887, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 56447, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 67199, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 67455, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 67711, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 67967, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 68223, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 68479, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 68735, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 68991, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 69247, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 69759, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 70015, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 70271, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 70527, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 70783, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 71039, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 80511, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 80767, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 81023, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 81279, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 81535, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 81791, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 82047, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 82303, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 82559, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 82815, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 83327, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 83583, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 83839, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 84095, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 84351, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 84607, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 94335, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [1024, 64, 512, 96895, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [232, 64, 512, 106471, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [232, 64, 512, 160455, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 147023, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 200991, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 52487, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [240, 64, 512, 93039, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 133591, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 187575, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [248, 64, 512, 39055, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [376, 64, 512, 80631, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 121183, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 175167, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 26647, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_sparse_fwd, [shape info]: [384, 64, 512, 67199, 1, 640, 512](SQ, HQ, DQK, SKV, HKV, TOPK, DV), [count]: 8
+flag_gems.ops.flash_mla_with_kvcache, [shape info]: [32, 1, 64, 512, 512, 128, 256](batch, seq_q, num_heads_q, head_dim_k, head_dim_v, topk, page_block_size), [count]: 2459280
+flag_gems.ops.flash_mla_with_kvcache, [shape info]: [16, 1, 64, 512, 512, 128, 256](batch, seq_q, num_heads_q, head_dim_k, head_dim_v, topk, page_block_size), [count]: 47424
+flag_gems.ops.fp8_gemm, [shape info]: [32, 1792, 5120, 1](m, n, k, batch), [count]: 2459280
+flag_gems.ops.fp8_gemm, [shape info]: [32, 32768, 1280, 1](m, n, k, batch), [count]: 2459280
+flag_gems.ops.fp8_gemm, [shape info]: [32, 4608, 5120, 1](m, n, k, batch), [count]: 2459280
+flag_gems.ops.fp8_gemm, [shape info]: [32, 5120, 2304, 1](m, n, k, batch), [count]: 2459280
+flag_gems.ops.fp8_gemm, [shape info]: [32, 5120, 8192, 1](m, n, k, batch), [count]: 2459280
+flag_gems.ops.fp8_gemm, [shape info]: [32, 4096, 1280, 1](m, n, k, batch), [count]: 492480
+flag_gems.ops.fp8_gemm, [shape info]: [32, 25600, 6144, 1](m, n, k, batch), [count]: 120000
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 1792, 5120, 1](m, n, k, batch), [count]: 65520
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 32768, 1280, 1](m, n, k, batch), [count]: 65520
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 4608, 5120, 1](m, n, k, batch), [count]: 65520
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 5120, 2304, 1](m, n, k, batch), [count]: 65520
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 5120, 8192, 1](m, n, k, batch), [count]: 65520
+flag_gems.ops.fp8_gemm, [shape info]: [16, 1792, 5120, 1](m, n, k, batch), [count]: 47424
+flag_gems.ops.fp8_gemm, [shape info]: [16, 32768, 1280, 1](m, n, k, batch), [count]: 47424
+flag_gems.ops.fp8_gemm, [shape info]: [16, 4608, 5120, 1](m, n, k, batch), [count]: 47424
+flag_gems.ops.fp8_gemm, [shape info]: [16, 5120, 2304, 1](m, n, k, batch), [count]: 47424
+flag_gems.ops.fp8_gemm, [shape info]: [16, 5120, 8192, 1](m, n, k, batch), [count]: 47424
+flag_gems.ops.fp8_gemm, [shape info]: [1008, 1792, 5120, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1008, 32768, 1280, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1008, 4608, 5120, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1008, 5120, 2304, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1008, 5120, 8192, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 1792, 5120, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 32768, 1280, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 4608, 5120, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 5120, 2304, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 5120, 8192, 1](m, n, k, batch), [count]: 18144
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 1792, 5120, 1](m, n, k, batch), [count]: 13776
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 32768, 1280, 1](m, n, k, batch), [count]: 13776
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 4608, 5120, 1](m, n, k, batch), [count]: 13776
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 5120, 2304, 1](m, n, k, batch), [count]: 13776
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 5120, 8192, 1](m, n, k, batch), [count]: 13776
+flag_gems.ops.fp8_gemm, [shape info]: [16, 4096, 1280, 1](m, n, k, batch), [count]: 9984
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 4096, 1280, 1](m, n, k, batch), [count]: 9888
+flag_gems.ops.fp8_gemm, [shape info]: [1024, 25600, 6144, 1](m, n, k, batch), [count]: 6240
+flag_gems.ops.fp8_gemm, [shape info]: [1008, 25600, 6144, 1](m, n, k, batch), [count]: 1728
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 25600, 6144, 1](m, n, k, batch), [count]: 1728
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 25600, 6144, 1](m, n, k, batch), [count]: 1312
+flag_gems.ops.fp8_gemm, [shape info]: [994, 4096, 1280, 1](m, n, k, batch), [count]: 896
+flag_gems.ops.fp8_gemm, [shape info]: [1002, 4096, 1280, 1](m, n, k, batch), [count]: 864
+flag_gems.ops.fp8_gemm, [shape info]: [1005, 4096, 1280, 1](m, n, k, batch), [count]: 864
+flag_gems.ops.fp8_gemm, [shape info]: [1007, 4096, 1280, 1](m, n, k, batch), [count]: 864
+flag_gems.ops.fp8_gemm, [shape info]: [1009, 4096, 1280, 1](m, n, k, batch), [count]: 864
+flag_gems.ops.fp8_gemm, [shape info]: [1020, 4096, 1280, 1](m, n, k, batch), [count]: 864
+flag_gems.ops.fp8_gemm, [shape info]: [1022, 4096, 1280, 1](m, n, k, batch), [count]: 864
+flag_gems.ops.fp8_gemm, [shape info]: [240, 1792, 5120, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [240, 32768, 1280, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [240, 4608, 5120, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [240, 5120, 2304, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [240, 5120, 8192, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [384, 1792, 5120, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [384, 32768, 1280, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [384, 4608, 5120, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [384, 5120, 2304, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [384, 5120, 8192, 1](m, n, k, batch), [count]: 672
+flag_gems.ops.fp8_gemm, [shape info]: [248, 1792, 5120, 1](m, n, k, batch), [count]: 504
+flag_gems.ops.fp8_gemm, [shape info]: [248, 32768, 1280, 1](m, n, k, batch), [count]: 504
+flag_gems.ops.fp8_gemm, [shape info]: [248, 4608, 5120, 1](m, n, k, batch), [count]: 504
+flag_gems.ops.fp8_gemm, [shape info]: [248, 5120, 2304, 1](m, n, k, batch), [count]: 504
+flag_gems.ops.fp8_gemm, [shape info]: [248, 5120, 8192, 1](m, n, k, batch), [count]: 504
+flag_gems.ops.fp8_gemm, [shape info]: [1000, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1001, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1011, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1012, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1013, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1014, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1015, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1016, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1017, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [1018, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [996, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [997, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [998, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [999, 4096, 1280, 1](m, n, k, batch), [count]: 432
+flag_gems.ops.fp8_gemm, [shape info]: [232, 1792, 5120, 1](m, n, k, batch), [count]: 336
+flag_gems.ops.fp8_gemm, [shape info]: [232, 32768, 1280, 1](m, n, k, batch), [count]: 336
+flag_gems.ops.fp8_gemm, [shape info]: [232, 4608, 5120, 1](m, n, k, batch), [count]: 336
+flag_gems.ops.fp8_gemm, [shape info]: [232, 5120, 2304, 1](m, n, k, batch), [count]: 336
+flag_gems.ops.fp8_gemm, [shape info]: [232, 5120, 8192, 1](m, n, k, batch), [count]: 336
+flag_gems.ops.fp8_gemm, [shape info]: [376, 1792, 5120, 1](m, n, k, batch), [count]: 168
+flag_gems.ops.fp8_gemm, [shape info]: [376, 32768, 1280, 1](m, n, k, batch), [count]: 168
+flag_gems.ops.fp8_gemm, [shape info]: [376, 4608, 5120, 1](m, n, k, batch), [count]: 168
+flag_gems.ops.fp8_gemm, [shape info]: [376, 5120, 2304, 1](m, n, k, batch), [count]: 168
+flag_gems.ops.fp8_gemm, [shape info]: [376, 5120, 8192, 1](m, n, k, batch), [count]: 168
+flag_gems.ops.fp8_gemm, [shape info]: [240, 25600, 6144, 1](m, n, k, batch), [count]: 64
+flag_gems.ops.fp8_gemm, [shape info]: [384, 25600, 6144, 1](m, n, k, batch), [count]: 64
+flag_gems.ops.fp8_gemm, [shape info]: [248, 25600, 6144, 1](m, n, k, batch), [count]: 48
+flag_gems.ops.fp8_gemm, [shape info]: [232, 25600, 6144, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [234, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [237, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [239, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [241, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [380, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [382, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [384, 4096, 1280, 1](m, n, k, batch), [count]: 32
+flag_gems.ops.fp8_gemm, [shape info]: [228, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [229, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [230, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [231, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [232, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [233, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [243, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [244, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [245, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [246, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [375, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [376, 25600, 6144, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [376, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [377, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_gemm, [shape info]: [378, 4096, 1280, 1](m, n, k, batch), [count]: 16
+flag_gems.ops.fp8_mega_moe, [shape info]: [32, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 2459280
+flag_gems.ops.fp8_mega_moe, [shape info]: [1024, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 65520
+flag_gems.ops.fp8_mega_moe, [shape info]: [16, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 47424
+flag_gems.ops.fp8_mega_moe, [shape info]: [1008, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 18144
+flag_gems.ops.fp8_mega_moe, [shape info]: [1016, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 18144
+flag_gems.ops.fp8_mega_moe, [shape info]: [1000, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 13776
+flag_gems.ops.fp8_mega_moe, [shape info]: [240, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 672
+flag_gems.ops.fp8_mega_moe, [shape info]: [384, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 672
+flag_gems.ops.fp8_mega_moe, [shape info]: [248, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 504
+flag_gems.ops.fp8_mega_moe, [shape info]: [232, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 336
+flag_gems.ops.fp8_mega_moe, [shape info]: [376, 5120, 2304, 384, 48, 6, 8, 32768](tokens, hidden, intermediate, experts, local_experts, topk, ep, capacity), [count]: 168
+flag_gems.ops.mm, [shape info]: [32, 24, 20480](m, n, k), [count]: 4918560
+flag_gems.ops.mm, [shape info]: [32, 384, 5120](m, n, k), [count]: 2459280
+flag_gems.ops.mm, [shape info]: [32, 32, 5120](m, n, k), [count]: 492480
+flag_gems.ops.mm, [shape info]: [32, 128, 512](m, n, k), [count]: 240000
+flag_gems.ops.mm, [shape info]: [32, 1024, 5120](m, n, k), [count]: 180000
+flag_gems.ops.mm, [shape info]: [1024, 24, 20480](m, n, k), [count]: 131040
+flag_gems.ops.mm, [shape info]: [16, 24, 20480](m, n, k), [count]: 94848
+flag_gems.ops.mm, [shape info]: [1024, 384, 5120](m, n, k), [count]: 65520
+flag_gems.ops.mm, [shape info]: [32, 16160, 5120](m, n, k), [count]: 60000
+flag_gems.ops.mm, [shape info]: [32, 512, 5120](m, n, k), [count]: 60000
+flag_gems.ops.mm, [shape info]: [16, 384, 5120](m, n, k), [count]: 47424
+flag_gems.ops.mm, [shape info]: [1008, 24, 20480](m, n, k), [count]: 36288
+flag_gems.ops.mm, [shape info]: [1016, 24, 20480](m, n, k), [count]: 36288
+flag_gems.ops.mm, [shape info]: [1000, 24, 20480](m, n, k), [count]: 27552
+flag_gems.ops.mm, [shape info]: [1008, 384, 5120](m, n, k), [count]: 18144
+flag_gems.ops.mm, [shape info]: [1016, 384, 5120](m, n, k), [count]: 18144
+flag_gems.ops.mm, [shape info]: [1000, 384, 5120](m, n, k), [count]: 13776
+flag_gems.ops.mm, [shape info]: [16, 32, 5120](m, n, k), [count]: 9984
+flag_gems.ops.mm, [shape info]: [1024, 32, 5120](m, n, k), [count]: 9888
+flag_gems.ops.mm, [shape info]: [8192, 128, 512](m, n, k), [count]: 9888
+flag_gems.ops.mm, [shape info]: [8192, 1024, 5120](m, n, k), [count]: 7416
+flag_gems.ops.mm, [shape info]: [2, 16160, 5120](m, n, k), [count]: 3120
+flag_gems.ops.mm, [shape info]: [1, 16160, 5120](m, n, k), [count]: 2496
+flag_gems.ops.mm, [shape info]: [8192, 512, 5120](m, n, k), [count]: 2472
+flag_gems.ops.mm, [shape info]: [240, 24, 20480](m, n, k), [count]: 1344
+flag_gems.ops.mm, [shape info]: [384, 24, 20480](m, n, k), [count]: 1344
+flag_gems.ops.mm, [shape info]: [248, 24, 20480](m, n, k), [count]: 1008
+flag_gems.ops.mm, [shape info]: [7952, 128, 512](m, n, k), [count]: 896
+flag_gems.ops.mm, [shape info]: [994, 32, 5120](m, n, k), [count]: 896
+flag_gems.ops.mm, [shape info]: [1002, 32, 5120](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [1005, 32, 5120](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [1007, 32, 5120](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [1009, 32, 5120](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [1020, 32, 5120](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [1022, 32, 5120](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [7972, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [7988, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8004, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8016, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8040, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8056, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8072, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8092, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8108, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8124, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8140, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8160, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [8176, 128, 512](m, n, k), [count]: 864
+flag_gems.ops.mm, [shape info]: [232, 24, 20480](m, n, k), [count]: 672
+flag_gems.ops.mm, [shape info]: [240, 384, 5120](m, n, k), [count]: 672
+flag_gems.ops.mm, [shape info]: [384, 384, 5120](m, n, k), [count]: 672
+flag_gems.ops.mm, [shape info]: [7952, 1024, 5120](m, n, k), [count]: 672
+flag_gems.ops.mm, [shape info]: [7972, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [7988, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8004, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8016, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8040, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8056, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8072, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8092, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8108, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8124, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8140, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8160, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [8176, 1024, 5120](m, n, k), [count]: 648
+flag_gems.ops.mm, [shape info]: [248, 384, 5120](m, n, k), [count]: 504
+flag_gems.ops.mm, [shape info]: [1000, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1001, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1011, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1012, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1013, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1014, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1015, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1016, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1017, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [1018, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [996, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [997, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [998, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [999, 32, 5120](m, n, k), [count]: 432
+flag_gems.ops.mm, [shape info]: [232, 384, 5120](m, n, k), [count]: 336
+flag_gems.ops.mm, [shape info]: [376, 24, 20480](m, n, k), [count]: 336
+flag_gems.ops.mm, [shape info]: [7952, 512, 5120](m, n, k), [count]: 224
+flag_gems.ops.mm, [shape info]: [7972, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [7988, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8004, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8016, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8040, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8056, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8072, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8092, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8108, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8124, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8140, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8160, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [8176, 512, 5120](m, n, k), [count]: 216
+flag_gems.ops.mm, [shape info]: [376, 384, 5120](m, n, k), [count]: 168
+flag_gems.ops.mm, [shape info]: [1828, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1844, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1860, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1872, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1896, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1912, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1928, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1948, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1964, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [234, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [237, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [239, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [241, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [3004, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [3020, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [3040, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [3056, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [3072, 128, 512](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [380, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [382, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [384, 32, 5120](m, n, k), [count]: 32
+flag_gems.ops.mm, [shape info]: [1828, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1844, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1860, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1872, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1896, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1912, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1928, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1948, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [1964, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [3004, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [3020, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [3040, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [3056, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [3072, 1024, 5120](m, n, k), [count]: 24
+flag_gems.ops.mm, [shape info]: [228, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [229, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [230, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [231, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [232, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [233, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [243, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [244, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [245, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [246, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [375, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [376, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [377, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [378, 32, 5120](m, n, k), [count]: 16
+flag_gems.ops.mm, [shape info]: [1828, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1844, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1860, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1872, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1896, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1912, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1928, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1948, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [1964, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [3004, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [3020, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [3040, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [3056, 512, 5120](m, n, k), [count]: 8
+flag_gems.ops.mm, [shape info]: [3072, 512, 5120](m, n, k), [count]: 8
